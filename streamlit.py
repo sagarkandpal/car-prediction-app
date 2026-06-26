@@ -2,7 +2,7 @@ import streamlit as st
 import requests
 
 # FastAPI backend ka URL
-API_URL = "http://127.0.0.1:8000/predict"
+API_URL = "https://car-prediction-app-6eox.onrender.com"
 
 # 🎨 Page Config - Wide layout aur premium title
 st.set_page_config(page_title="Premium Car Predictor", page_icon="🚘", layout="wide")
